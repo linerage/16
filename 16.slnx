@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="16.2/16.2.csproj" />
+  <Project Path="16.3/16.3.csproj" />
+  <Project Path="16.4/16.4.csproj" />
+  <Project Path="16.5/16.5.csproj" />
+  <Project Path="16/16.csproj" />
+</Solution>
